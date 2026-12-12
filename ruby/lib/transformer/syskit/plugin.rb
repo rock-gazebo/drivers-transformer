@@ -334,7 +334,7 @@ module Transformer
 
             def self.require_models(app)
                 app.using_task_library('transformer')
-                Syskit.conf.use_deployment('transformer_broadcaster')
+                Syskit.conf.use_deployment('transformer_broadcaster', on: "localhost")
             end
         end
 
